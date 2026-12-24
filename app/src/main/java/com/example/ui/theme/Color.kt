@@ -1,0 +1,130 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light Mode — Porcelain Monograph (crisp white cards on cool porcelain canvas; WCAG AA+ contrast)
+val PlumPrimaryLight = Color(0xFF6B2D5C)
+val OnPlumPrimaryLight = Color(0xFFFFFFFF)
+val PlumContainerLight = Color(0xFFF3E2EF)
+val OnPlumContainerLight = Color(0xFF3A1031)
+
+val SlateSecondaryLight = Color(0xFF3B526B)
+val OnSlateSecondaryLight = Color(0xFFFFFFFF)
+val SlateContainerLight = Color(0xFFE1EAF3)
+val OnSlateContainerLight = Color(0xFF16293C)
+
+val SageTertiaryLight = Color(0xFF1E6B52)
+val OnSageTertiaryLight = Color(0xFFFFFFFF)
+val SageContainerLight = Color(0xFFD7F0E6)
+val OnSageContainerLight = Color(0xFF0A3828)
+
+val CanvasLight = Color(0xFFF6F7F9)
+val SurfaceLight = Color(0xFFFFFFFF)
+val SurfaceVariantLight = Color(0xFFEBEEF3)
+val SurfaceContainerLowestLight = Color(0xFFFFFFFF)
+val SurfaceContainerLowLight = Color(0xFFF9FAFC)
+val SurfaceContainerLight = Color(0xFFF0F2F6)
+val SurfaceContainerHighLight = Color(0xFFE6EAF0)
+val SurfaceContainerHighestLight = Color(0xFFDCE1E9)
+
+val InkLight = Color(0xFF171B24)
+val MutedInkLight = Color(0xFF545E70) // > 6.2:1 on white, > 5.7:1 on porcelain canvas
+val OutlineLight = Color(0xFFC3CBD8)
+val OutlineVariantLight = Color(0xFFDFE3EA)
+
+val ErrorLight = Color(0xFFBA1A1A)
+val OnErrorLight = Color(0xFFFFFFFF)
+val ErrorContainerLight = Color(0xFFFFDAD6)
+val OnErrorContainerLight = Color(0xFF410002)
+
+// Dark Mode — Obsidian Monograph (deep slate-obsidian canvas, luminous plum & slate accents; WCAG AA+)
+val PlumPrimaryDark = Color(0xFFD49AC6)
+val OnPlumPrimaryDark = Color(0xFF3D1334)
+val PlumContainerDark = Color(0xFF522347)
+val OnPlumContainerDark = Color(0xFFF8E0F2)
+
+val SlateSecondaryDark = Color(0xFF9CB5CF)
+val OnSlateSecondaryDark = Color(0xFF15293D)
+val SlateContainerDark = Color(0xFF283B4F)
+val OnSlateContainerDark = Color(0xFFDCE9F7)
+
+val SageTertiaryDark = Color(0xFF7AD0B0)
+val OnSageTertiaryDark = Color(0xFF063827)
+val SageContainerDark = Color(0xFF174D3A)
+val OnSageContainerDark = Color(0xFFD0F4E6)
+
+val CanvasDark = Color(0xFF0E1117)
+val SurfaceDark = Color(0xFF161B24)
+val SurfaceVariantDark = Color(0xFF1E2633)
+val SurfaceContainerLowestDark = Color(0xFF090C11)
+val SurfaceContainerLowDark = Color(0xFF121720)
+val SurfaceContainerDark = Color(0xFF1A202B)
+val SurfaceContainerHighDark = Color(0xFF222A38)
+val SurfaceContainerHighestDark = Color(0xFF2C3546)
+
+val InkDark = Color(0xFFECEFF4)
+val MutedInkDark = Color(0xFF9AA5B8) // > 6.8:1 on SurfaceDark & CanvasDark
+val OutlineDark = Color(0xFF3B4659)
+val OutlineVariantDark = Color(0xFF2A3241)
+
+val ErrorDark = Color(0xFFFFB4AB)
+val OnErrorDark = Color(0xFF690005)
+val ErrorContainerDark = Color(0xFF93000A)
+val OnErrorContainerDark = Color(0xFFFFDAD6)
+
+// Evidence & Impact Factor Badge Tones — Light
+val GuidelineBgLight = Color(0xFFFBEFD4)
+val GuidelineInkLight = Color(0xFF6B4300)
+val MetaBgLight = Color(0xFFEEE3F7)
+val MetaInkLight = Color(0xFF4F2270)
+val SysReviewBgLight = Color(0xFFDDEAF6)
+val SysReviewInkLight = Color(0xFF15436B)
+val Phase3BgLight = Color(0xFFF8E0EA)
+val Phase3InkLight = Color(0xFF7C1B43)
+val Phase12BgLight = Color(0xFFE7E8F7)
+val Phase12InkLight = Color(0xFF333B7E)
+val IfCrownBgLight = Color(0xFFF9E5B5)
+val IfCrownInkLight = Color(0xFF5D3800)
+
+// Evidence & Impact Factor Badge Tones — Dark
+val GuidelineBgDark = Color(0xFF48330A)
+val GuidelineInkDark = Color(0xFFF7D17E)
+val MetaBgDark = Color(0xFF3D2256)
+val MetaInkDark = Color(0xFFE5C8FC)
+val SysReviewBgDark = Color(0xFF1A3A57)
+val SysReviewInkDark = Color(0xFFB3D6F7)
+val Phase3BgDark = Color(0xFF521D35)
+val Phase3InkDark = Color(0xFFF8BDD5)
+val Phase12BgDark = Color(0xFF292E57)
+val Phase12InkDark = Color(0xFFC5CAF7)
+val IfCrownBgDark = Color(0xFF4A350C)
+val IfCrownInkDark = Color(0xFFFAD885)
+
+// Hero Banner Overlay Scrims
+val HeroOverlayScrimStart = Color(0xF03E1736)
+val HeroOverlayScrimEnd = Color(0x663E1736)
+val HeroInk = Color(0xFFF6F7F9)
+val HeroInkMuted = Color(0xFFEBCEE4)
+
+// 10 Tumour Stream Categorical Accent Palette (colorblind-safe plum/slate editorial spectrum)
+val StreamThoLight = Color(0xFF6B2D5C)     // Deep Plum (Thoracic)
+val StreamBrLight = Color(0xFF942B4F)      // Clinical Burgundy (Breast)
+val StreamGiLight = Color(0xFF1F636B)      // Slate Teal (Gastrointestinal)
+val StreamGuLight = Color(0xFF374785)      // Royal Indigo (Genitourinary)
+val StreamGynLight = Color(0xFF9A4624)     // Burnished Rust (Gynaecological)
+val StreamMelLight = Color(0xFF2C5B85)     // Steel Blue (Melanoma & Skin)
+val StreamHncLight = Color(0xFF246648)     // Deep Forest (Head, Neck & CNS)
+val StreamSarLight = Color(0xFF8F5C0A)     // Warm Ochre (Sarcoma & Rare)
+val StreamHemLLight = Color(0xFF70457B)    // Dusty Mauve (Haem — Lymphoid)
+val StreamHemMLight = Color(0xFF445263)    // Slate Graphite (Haem — Myeloid & Cellular)
+
+val StreamThoDark = Color(0xFFD49AC6)
+val StreamBrDark = Color(0xFFEB8DAA)
+val StreamGiDark = Color(0xFF6BC7D0)
+val StreamGuDark = Color(0xFF98A9F0)
+val StreamGynDark = Color(0xFFEB9B79)
+val StreamMelDark = Color(0xFF7FB8E8)
+val StreamHncDark = Color(0xFF77CFA5)
+val StreamSarDark = Color(0xFFEDB75E)
+val StreamHemLDark = Color(0xFFCDA0DC)
+val StreamHemMDark = Color(0xFF9EB0C5)

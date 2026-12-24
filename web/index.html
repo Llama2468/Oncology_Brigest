@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Oncology Brigest v1.0</title>
+  <meta name="description" content="Offline-first PubMed clinical oncology and haematology reader with 10 tumour streams, human-only filtering, and a 39-journal shelf." />
+  <meta name="theme-color" content="#471B3C" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0E1117" media="(prefers-color-scheme: dark)" />
+
+  <!-- iOS Safari Home Screen Web App support -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Onco Brigest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+
+  <!-- Favicons & Chrome PWA manifest -->
+  <link rel="icon" type="image/png" sizes="64x64" href="./icons/favicon-64.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="nav-rail" aria-label="Primary navigation">
+      <div class="rail-brand">
+        <img src="./icons/icon-192.png" alt="Oncology Brigest icon" />
+        <div>
+          <div class="rail-brand-title">Oncology Brigest</div>
+          <div class="rail-brand-sub">V1.0 · PUBMED</div>
+        </div>
+      </div>
+      <div id="rail-nav-items"></div>
+    </aside>
+
+    <main class="main-area" id="main-content" role="main"></main>
+
+    <nav class="nav-bottom" aria-label="Primary navigation" id="bottom-nav"></nav>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" aria-live="polite"></div>
+
+  <script src="./data.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>

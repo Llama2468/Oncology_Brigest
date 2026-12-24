@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Oncology Brigest</string>
+    <string name="app_full_title">Oncology Brigest</string>
+    <string name="app_version_label">v1.0</string>
+    <string name="nav_digest">Digest</string>
+    <string name="nav_journals">Journals</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_feeds">Streams</string>
+    <string name="action_sync">Sync PubMed</string>
+    <string name="action_back">Navigate back</string>
+    <string name="action_bookmark">Toggle bookmark</string>
+    <string name="action_share">Share citation</string>
+    <string name="action_open_pubmed">Open on PubMed</string>
+    <string name="action_open_pmc">Read open full text</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="action_copy_pmid">Copy PMID</string>
+    <string name="action_copy_citation">Copy AMA citation</string>
+    <string name="desc_hero_banner">Oncology Brigest header</string>
+    <string name="desc_empty_library">Stack of clinical oncology journals illustration</string>
+</resources>

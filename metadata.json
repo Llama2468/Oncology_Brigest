@@ -1,0 +1,8 @@
+{
+  "name": "Oncology Brigest",
+  "description": "Offline-first PubMed clinical oncology and haematology reader with 10 tumour streams, human-only filtering, journal shelf, and CPD notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
